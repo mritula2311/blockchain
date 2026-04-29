@@ -10,12 +10,12 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@nomicfoundation/hardhat-ethers": "^3.0.8",
-    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-ethers": "^4.0.7",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "^22.10.5",
     "ethers": "^6.13.5",
-    "hardhat": "^2.22.17",
+    "hardhat": "^3.3.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.2"
   }
